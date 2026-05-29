@@ -1,0 +1,12 @@
+{
+  "title": "Apple's $100 billion U.S. investment sparks market rally and tariff carveout debate",
+  "summary": "A large domestic manufacturing commitment from Apple lifted suppliers and fueled expectations of tariff exemptions for firms that invest in the U.S.",
+  "body": "Apple announced a $100 billion commitment to expand U.S. manufacturing and its supply chain footprint. Investors interpreted the move as a signal that the Trump administration could exempt heavy domestic investors from new tariff pressure, especially after Apple executives appeared with President Trump and highlighted chip, glass, and component partnerships inside the U.S. The rally spread to suppliers such as Corning, GlobalFoundries, Amkor, Broadcom, Applied Materials, and Texas Instruments. Supporters see the plan as proof that policy can redirect industrial investment, while critics question whether this creates a pay-to-play system for tariff relief.",
+  "images": [
+    {
+      "url": "https://example.com/apple-white-house.jpg",
+      "alt_text": "Tim Cook and President Trump at a White House investment announcement",
+      "caption": "White House investment event"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "request_id": "2290fd65cd5d45458faddb417141f0ca",
+  "article": {
+    "title": "Apple's $100 billion U.S. investment sparks market rally and tariff carveout debate",
+    "summary": "A large domestic manufacturing commitment from Apple lifted suppliers and fueled expectations of tariff exemptions for firms that invest in the U.S.",
+    "body": "Apple announced a $100 billion commitment to expand U.S. manufacturing and its supply chain footprint. Investors interpreted the move as a signal that the Trump administration could exempt heavy domestic investors from new tariff pressure, especially after Apple executives appeared with President Trump and highlighted chip, glass, and component partnerships inside the U.S. The rally spread to suppliers such as Corning, GlobalFoundries, Amkor, Broadcom, Applied Materials, and Texas Instruments. Supporters see the plan as proof that policy can redirect industrial investment, while critics question whether this creates a pay-to-play system for tariff relief.",
+    "source_url": null,
+    "images": [
+      {
+        "url": "https://example.com/apple-white-house.jpg",
+        "alt_text": "Tim Cook and President Trump at a White House investment announcement",
+        "caption": "White House investment event"
+      }
+    ],
+    "extracted_at": "2026-05-29T04:44:57.059837Z"
+  },
+  "analysis": {
+    "summary": "Apple's $100 billion US investment sparks market rally and tariff carveout debate. A large domestic manufacturing commitment from Apple lifted suppliers and fueled expectations of tariff exemptions for firms that invest in the US.",
+    "humor_points": [
+      "“tariff”与“billion”并列出现，自带戏剧反差。",
+      "资本动作和政策预期同时推动情绪，容易形成调侃空间。"
+    ],
+    "gripe_points": [
+      "市场可能把投资承诺过度解读为确定性的政策红利。",
+      "新闻叙事强调利好，但落地节奏和成本回收仍存在不确定性。"
+    ],
+    "core_points": [
+      "Apple's $100 billion U.S. investment sparks market rally and tariff carveout debate",
+      "A large domestic manufacturing commitment from Apple lifted suppliers and fueled expectations of tariff exemptions for firms that invest in the U.S.",
+      "Apple's $100 billion US investment sparks market rally and tariff carveout debate."
+    ],
+    "controversies": [
+      "是否形成对大公司的政策倾斜（关键词：tariff）。",
+      "投资承诺与实际本土制造落地之间是否存在叙事落差。",
+      "关税豁免逻辑是否会扭曲市场竞争。"
+    ],
+    "keywords": [
+      "tariff",
+      "billion",
+      "investment",
+      "rally",
+      "investors",
+      "trump"
+    ],
+    "image_observations": [
+      {
+        "image_url": "https://example.com/apple-white-house.jpg",
+        "observation": "图片可能展示：Tim Cook and President Trump at a White House investment announcement",
+        "analysis_mode": "fallback",
+        "reason": "未配置视觉模型，使用图片元数据降级分析"
+      }
+    ],
+    "analysis_mode": "mock-fallback"
+  },
+  "reddit": {
+    "retrieval_status": "ok",
+    "query": "Apple's $100 billion U.S. investment sparks market rally and tariff carveout debate tariff billion investment",
+    "message": "已检索 2 个 Reddit 帖子，提炼 3 条参考评论。",
+    "related_posts": [
+      {
+        "title": "Apple may have just bought itself a tariff exception",
+        "url": "https://www.reddit.com/r/stocks/comments/example2/apple_may_have_just_bought_itself_a_tariff_exception/",
+        "subreddit": "stocks",
+        "score": 1200,
+        "num_comments": 240
+      },
+      {
+        "title": "Corporate capex as policy leverage",
+        "url": "https://www.reddit.com/r/economics/comments/example3/corporate_capex_as_policy_leverage/",
+        "subreddit": "economics",
+        "score": 875,
+        "num_comments": 98
+      }
+    ],
+    "reference_comments": [
+      {
+        "text": "This reads less like reshoring and more like tariff insurance with better branding.",
+        "ups": 721,
+        "score": 7.561,
+        "subreddit": "stocks",
+        "source_url": "https://www.reddit.com/r/stocks/comments/example2/apple_may_have_just_bought_itself_a_tariff_exception/",
+        "pattern_tags": [
+          "短句一击"
+        ]
+      },
+      {
+        "text": "Turns out industrial policy is just a loyalty program for companies with nine-figure budgets.",
+        "ups": 884,
+        "score": 7.209,
+        "subreddit": "stocks",
+        "source_url": "https://www.reddit.com/r/stocks/comments/example2/apple_may_have_just_bought_itself_a_tariff_exception/",
+        "pattern_tags": [
+          "一句话点题"
+        ]
+      },
+      {
+        "text": "If the exemption is real, the policy takeaway is simple: pay to play.",
+        "ups": 533,
+        "score": 6.596,
+        "subreddit": "economics",
+        "source_url": "https://www.reddit.com/r/economics/comments/example3/corporate_capex_as_policy_leverage/",
+        "pattern_tags": [
+          "反直觉开场",
+          "短句一击"
+        ]
+      }
+    ],
+    "pattern_summary": [
+      "高互动评论常使用“短句一击”套路",
+      "高互动评论常使用“一句话点题”套路",
+      "高互动评论常使用“反直觉开场”套路"
+    ],
+    "confidence": "high"
+  },
+  "comments": [
+    {
+      "style": "contrarian",
+      "text": "市场最兴奋的未必是投资额本身，而是大家都在默认“投得够多，就能拿到政策 VIP 通道”。",
+      "rationale": "抓住争议点：是否形成对大公司的政策倾斜（关键词：tariff）。",
+      "image_idea": "配图创意：用讽刺插画表现“是否形成对大公司的政策倾斜（关键词：tariff）。”。",
+      "derived_from": [
+        "tariff",
+        "billion",
+        "高互动评论常使用“短句一击”套路"
+      ]
+    },
+    {
+      "style": "summary",
+      "text": "一句话总结：Apple's $100 billion U.S. investment sparks market rally and tariff carveout debate，资本开支在这条新闻里不仅是成本，更像是换取确定性的入场券。",
+      "rationale": "借鉴了高互动评论常使用“短句一击”套路的表达方式，先总结再下判断。",
+      "image_idea": "配图创意：用讽刺插画表现“是否形成对大公司的政策倾斜（关键词：tariff）。”。",
+      "derived_from": [
+        "tariff",
+        "billion",
+        "高互动评论常使用“短句一击”套路"
+      ]
+    },
+    {
+      "style": "joke",
+      "text": "以前拼供应链效率，现在拼谁先把“关税豁免申请书”写成百亿预算。",
+      "rationale": "把政策语言翻译成日常吐槽，制造反差笑点。",
+      "image_idea": "配图创意：用讽刺插画表现“是否形成对大公司的政策倾斜（关键词：tariff）。”。",
+      "derived_from": [
+        "tariff",
+        "billion",
+        "高互动评论常使用“短句一击”套路"
+      ]
+    },
+    {
+      "style": "question",
+      "text": "如果大公司靠巨额投资就能获得豁免，那小公司参与的到底是自由市场，还是门槛越来越高的会员制？",
+      "rationale": "用追问把争议抛给评论区。",
+      "image_idea": "配图创意：用讽刺插画表现“是否形成对大公司的政策倾斜（关键词：tariff）。”。",
+      "derived_from": [
+        "tariff",
+        "billion",
+        "高互动评论常使用“短句一击”套路"
+      ]
+    }
+  ],
+  "step_status": [
+    {
+      "name": "normalize_article",
+      "status": "ok",
+      "message": "已完成新闻内容归一化。"
+    },
+    {
+      "name": "analyze_post",
+      "status": "degraded",
+      "message": "已完成新闻理解，图片分析使用降级模式。"
+    },
+    {
+      "name": "learn_reddit_patterns",
+      "status": "ok",
+      "message": "已检索 2 个 Reddit 帖子，提炼 3 条参考评论。"
+    },
+    {
+      "name": "generate_comments",
+      "status": "ok",
+      "message": "已生成 4 条原创评论候选。"
+    }
+  ]
+}
